@@ -6,14 +6,18 @@
 
 [Project site](https://reallabsprojects.github.io/real-commander/) · [Download & checksums](https://github.com/reallabsprojects/real-commander/releases/tag/v1.0.0-rc.2) · [Exact release CI](https://github.com/reallabsprojects/real-commander/actions/runs/52924002020)
 
+![Approved Real Commander Relay Bird identity and wordmark](https://reallabsprojects.github.io/real-commander/assets/brand/github-social-preview.png)
+
+*Approved visual identity displayed separately; rights reserved, not under MIT. See [brand notice](https://reallabsprojects.github.io/real-commander/assets/brand/BRAND-ASSET-NOTICE.txt).*
+
 ![Original technical visualization of the synthetic advisory fixture; zero dispatched workers](https://reallabsprojects.github.io/real-commander/assets/advisory-fixture.gif)
 
-*Original technical visualization, not live host execution. Original brand artwork is not included.* No actual agent execution or security sandbox.
+*Original technical visualization, not live host execution. Brand artwork is not included in the source release archive.* No actual agent execution or security sandbox.
 
 
 **One intent. Many coordinated skills.**
 
-Brand artwork intentionally omitted from this source-only preview; illustrative site assets are separate.
+The original approved Relay Bird artwork is displayed on the project site and README; it remains excluded from the MIT source release archive.
 
 Hybrid orchestration skill for multi-stage engineering workflows. Routes specialists, validates dependency graphs, and tracks evidence without pretending to execute unavailable workers.
 

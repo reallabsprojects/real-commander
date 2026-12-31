@@ -1,3 +1,7 @@
-# Asset scope
+# Asset scope and provenance
 
-No brand artwork is included in the source ZIP. Original Relay Bird identity is retained privately and not licensed under MIT. Its provenance and similar-mark review are not fully established. Public-facing project descriptors and independently authored text/abstract workflow diagrams do not assert exclusive rights. No stock assets or third-party fonts are distributed.
+No brand artwork is included in the tagged source ZIP. On 2026-12-31 the original ChatGPT-generated identity archive and the identical owner-approved re-upload were compared byte for byte; all 18 identity file hashes also matched the branded, licensed, and rights-review snapshots. Only three exact verified display assets (Relay Bird vector, avatar and original hero raster) are served by the project website. No third-party imagery or embedded fonts were found in the selected files; no source design kit or font binaries are redistributed. The technical fixture GIF remains distinct from the brand identity.
+
+The user approved the brand for this project with a separate reserved-rights notice. [OpenAI terms](https://openai.com/policies/eu-terms-of-use/) distinguish ownership of output as between the parties from any guarantee of uniqueness; this provenance does not establish exclusive copyright or registration, nor exhaustive trademark clearance. No claim of such clearance is made. [Display notice](https://reallabsprojects.github.io/real-commander/assets/brand/BRAND-ASSET-NOTICE.txt).
+
+Typography references: [Barlow Condensed](https://github.com/google/fonts/blob/main/ofl/barlowcondensed/OFL.txt), [Space Grotesk](https://github.com/google/fonts/blob/main/ofl/spacegrotesk/OFL.txt), [DM Mono](https://github.com/google/fonts/blob/main/ofl/dmmono/OFL.txt) are licensed OFL 1.1. No font binaries distributed.
