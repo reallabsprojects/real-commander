@@ -30,3 +30,5 @@ These are development milestones in one snapshot, not separately released versio
 - Added bounded task, path and text sizes and refusal to replace a ledger with oversized data.
 - Bilingual README, issue and PR templates, scope and provenance notes.
 - Original brand artwork remains separately reserved and withheld. No worker execution claims.
+
+- Pinned standard Ubuntu 22.04 hosted runner for Python 3.9 compatibility; latest image 26.04 had no matching Python 3.9 build and failed before tests.

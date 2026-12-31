@@ -8,7 +8,7 @@
 [Actions](https://github.com/reallabsprojects/real-commander/actions) · [Releases](https://github.com/reallabsprojects/real-commander/releases)
 
 ## نصب و آزمون
-پوشهٔ `real-commander` را در دایرکتوری تأییدشدهٔ Agent Skills میزبان قرار بده؛ کشف اسکیل را در میزبان بررسی کن. اعتبارسنجی میزبان‌های واقعی هنوز انجام نشده است. ابزار اختیاری آفلاین Python 3.9+ و کتابخانهٔ استاندارد می‌خواهد.
+پوشهٔ `real-commander` را در دایرکتوری تأییدشدهٔ Agent Skills میزبان قرار بده؛ کشف اسکیل را در میزبان بررسی کن. اعتبارسنجی میزبان‌های واقعی هنوز انجام نشده است. ابزار اختیاری آفلاین Python 3.9+ و کتابخانهٔ استاندارد می‌خواهد؛ نسخهٔ دارای پشتیبانی امنیتی مانند 3.12 را استفاده کن. 3.9 فقط آزمون سازگاری قدیمی است.
 
 ```text
 python scripts/commander.py --help

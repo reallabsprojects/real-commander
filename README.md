@@ -14,7 +14,7 @@ Hybrid orchestration skill for multi-stage engineering workflows. Routes special
 [GitHub Actions](https://github.com/reallabsprojects/real-commander/actions) · [Releases](https://github.com/reallabsprojects/real-commander/releases)
 
 ## Install (manual, host-dependent)
-Copy the `real-commander` directory into the host's configured Agent Skills directory. Verify discovery in the host before use. Python 3.9+ is required for optional offline helpers. No third-party Python packages are needed.
+Copy the `real-commander` directory into the host's configured Agent Skills directory. Verify discovery in the host before use. Optional helpers require Python 3.9+; use a currently supported Python (e.g. 3.12). Python 3.9 is tested only for legacy compatibility. No third-party Python packages are needed.
 
 ## Use
 Invoke `real-commander` using the host's manual skill mechanism, or request a complex multi-stage engineering workflow. Simple tasks should bypass orchestration. See EXAMPLES.md and REFERENCE.md.
