@@ -31,7 +31,7 @@ Invoke `real-commander` using the host's manual skill mechanism, or request a co
 
 ## Offline helper quick start
 
-From the extracted directory run `python scripts/commander.py --help`, or validate a synthetic JSON plan with `python scripts/check_plan.py PLAN.json`. This only checks a plan; no worker is dispatched. CLI plan and ledger inputs are limited to 1 MiB UTF-8 JSON; duplicate keys, nonfinite and malformed JSON are rejected. Initialization uses atomic no-clobber file creation on supported filesystems; no live host or multiwriter guarantees. See [contract](REFERENCE.md).
+From the extracted directory run `python scripts/commander.py --help`, or validate a synthetic JSON plan with `python scripts/check_plan.py PLAN.json`. This only checks a plan; no worker is dispatched. CLI plan and ledger inputs are limited to 1 MiB UTF-8 JSON; duplicate keys, nonfinite and malformed JSON are rejected. Initialization uses atomic no-clobber file creation on supported filesystems; no live host or multiwriter guarantees. See [contract](REFERENCE.md) and [security guidance](SECURITY.md).
 
 ## Test
 `python -m unittest discover -s tests -v`
@@ -39,9 +39,6 @@ From the extracted directory run `python scripts/commander.py --help`, or valida
 Run `python examples/verify_offline.py` for a synthetic advisory host-envelope flow. It does not install or activate the skill, invoke third-party skills, dispatch workers, access a provider or enforce real permissions.
 
 An offline CI workflow is configured for Linux and Windows with reviewed version-tag commit pins and read-only repository permissions. CI definition runs on Linux and Windows with Python 3.9/3.12. Check the exact commit’s linked Actions runs for results. Real host execution is not qualified. Bundled Codex skill format validator passed. In an isolated OpenCode 2.4.5 loopback API probe, the skill was not discovered; host setup and activation remain unresolved. The Python CLI is the verified entry point.
-
-## Limits
-No independent worker engine, sandbox, permission enforcement, measured token savings, or verified Claude Code/Codex/Cursor integration. The host must enforce permissions and isolation. The ledger is not trusted proof. Offline checks enforce conservative portable lexical overlap and advisory permission consistency only; hosts must resolve real paths and enforce permissions. This repository is a source-only preview. No binaries or production assurance.
 
 ## License
 Original software and technical documentation: [MIT](LICENSE). Brand assets and marks are excluded; see [Brand rights](BRAND-LICENSE.md). Third-party rights remain subject to their own terms.
