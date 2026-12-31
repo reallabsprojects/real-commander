@@ -1,7 +1,13 @@
 # ریل کامندر | Real Commander
 [English](README.md) · [فارسی](README.fa.md)
 
-**کاندید آزمایشی 1.0.0-rc.2، فقط سورس و ابزار مشورتی. نتیجهٔ CI و انتشار را بررسی کن.**
+**پیش‌انتشار آزمایشی 1.0.0-rc.2، فقط سورس و ابزار مشورتی؛ میزبان واقعی تأیید نشده.**
+
+[سایت پروژه](https://reallabsprojects.github.io/real-commander/fa.html) · [دانلود و هش‌ها](https://github.com/reallabsprojects/real-commander/releases/tag/v1.0.0-rc.2) · [CI دقیق انتشار](https://github.com/reallabsprojects/real-commander/actions/runs/52924002020)
+
+![دموی فنی تألیفی از نمونهٔ مصنوعی، بدون اجرای عامل](https://reallabsprojects.github.io/real-commander/assets/advisory-fixture.gif)
+
+*دمو اجرای واقعی میزبان نیست؛ نشان اصلی هویت بصری بازتوزیع نشده است.*
 
 یک هدف، چند اسکیل هماهنگ. ابزار مشورتی هماهنگ‌سازی، مسیریابی متخصص‌های نصب‌شده، ترتیب وابستگی‌ها، بودجهٔ مرحله‌ای و بررسی شواهد است. موتور مستقل یا sandbox نیست.
 

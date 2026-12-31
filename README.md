@@ -2,7 +2,13 @@
 
 [فارسی](README.fa.md) · [English](README.md)
 
-**1.0.0-rc.2 experimental source-only advisory candidate. Check exact CI/release evidence before using.** No actual agent execution or security sandbox.
+**Experimental source-only prerelease v1.0.0-rc.2. Host runtime unqualified.**
+
+[Project site](https://reallabsprojects.github.io/real-commander/) · [Download & checksums](https://github.com/reallabsprojects/real-commander/releases/tag/v1.0.0-rc.2) · [Exact release CI](https://github.com/reallabsprojects/real-commander/actions/runs/52924002020)
+
+![Original technical visualization of the synthetic advisory fixture; zero dispatched workers](https://reallabsprojects.github.io/real-commander/assets/advisory-fixture.gif)
+
+*Original technical visualization, not live host execution. Original brand artwork is not included.* No actual agent execution or security sandbox.
 
 
 **One intent. Many coordinated skills.**
