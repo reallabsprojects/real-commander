@@ -1,0 +1,2 @@
+# Contributing
+For this experimental source prerelease, use isolated synthetic plans; report the version, Python version, OS, steps and expected/actual output. Keep proposed changes focused, add regression tests and run `python -m unittest discover -s tests -v`. Do not add third-party skill code or brand changes without provenance review and owner approval. Submit public issues and focused PRs only with synthetic, sanitized material.

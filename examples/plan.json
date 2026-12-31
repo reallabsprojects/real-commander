@@ -1,0 +1,19 @@
+{
+  "max_tasks": 2,
+  "tasks": [
+    {
+      "id": "inspect-fixture",
+      "depends_on": [],
+      "acceptance": "synthetic fixture inspected",
+      "write_paths": [],
+      "permissions": ["read"]
+    },
+    {
+      "id": "review-fixture",
+      "depends_on": ["inspect-fixture"],
+      "acceptance": "synthetic review recorded",
+      "write_paths": [],
+      "permissions": ["read"]
+    }
+  ]
+}

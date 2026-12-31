@@ -1,0 +1,43 @@
+# Real Commander
+
+[فارسی](README.fa.md) · [English](README.md)
+
+**1.0.0-rc.2 source-only advisory prerelease.** No actual agent execution or security sandbox.
+
+
+**One intent. Many coordinated skills.**
+
+Brand artwork intentionally omitted from this source-only preview; illustrative site assets are separate.
+
+Hybrid orchestration skill for multi-stage engineering workflows. Routes specialists, validates dependency graphs, and tracks evidence without pretending to execute unavailable workers.
+
+[GitHub Actions](https://github.com/reallabsprojects/real-commander/actions) · [Releases](https://github.com/reallabsprojects/real-commander/releases)
+
+## Install (manual, host-dependent)
+Copy the `real-commander` directory into the host's configured Agent Skills directory. Verify discovery in the host before use. Python 3.9+ is required for optional offline helpers. No third-party Python packages are needed.
+
+## Use
+Invoke `real-commander` using the host's manual skill mechanism, or request a complex multi-stage engineering workflow. Simple tasks should bypass orchestration. See EXAMPLES.md and REFERENCE.md.
+
+## Offline helper quick start
+
+From the extracted directory run `python scripts/commander.py --help`, or validate a synthetic JSON plan with `python scripts/check_plan.py PLAN.json`. This only checks a plan; no worker is dispatched. CLI plan and ledger inputs are limited to 1 MiB UTF-8 JSON; duplicate keys, nonfinite and malformed JSON are rejected. Initialization uses atomic no-clobber file creation on supported filesystems; no live host or multiwriter guarantees. See [contract](REFERENCE.md).
+
+## Test
+`python -m unittest discover -s tests -v`
+
+Run `python examples/verify_offline.py` for a synthetic advisory host-envelope flow. It does not install or activate the skill, invoke third-party skills, dispatch workers, access a provider or enforce real permissions.
+
+An offline CI workflow is configured for Linux and Windows with reviewed version-tag commit pins and read-only repository permissions. CI definition runs on Linux and Windows with Python 3.9/3.12. Check the exact commit’s linked Actions runs for results. Real host execution is not qualified.
+
+## Limits
+No independent worker engine, sandbox, permission enforcement, measured token savings, or verified Claude Code/Codex/Cursor integration. The host must enforce permissions and isolation. The ledger is not trusted proof. Offline checks enforce conservative portable lexical overlap and advisory permission consistency only; hosts must resolve real paths and enforce permissions. The preview is published as source only; no binaries or production assurance.
+
+## License
+Original software and technical documentation: [MIT](LICENSE). Brand assets and marks are excluded; see [Brand rights](BRAND-LICENSE.md). Third-party rights remain subject to their own terms.
+
+## Attribution and provenance
+Independent project; no upstream endorsement is claimed. See [notices](THIRD_PARTY_NOTICES.md), [acknowledgments](ACKNOWLEDGMENTS.md), [marks](TRADEMARKS.md) and [asset provenance](ASSET_PROVENANCE.md). Third-party snapshot comparison and source scope are documented in notices; no exclusive trademark or brand clearance is claimed.
+
+[Security](SECURITY.md) · [Release gates](RELEASE_CHECKLIST.md).
+
