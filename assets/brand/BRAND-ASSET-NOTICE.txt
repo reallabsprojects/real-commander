@@ -1,0 +1,9 @@
+Real Commander / The Relay Bird — approved identity display
+Copyright (c) 2026 Real Labs, to the extent rights exist. Brand artwork and names are reserved separately from the MIT software license. No license to redistribute the brand or imply endorsement is granted. No registered or exclusive trademark status is asserted.
+
+The exact mark, avatar and hero are the approved AI-assisted project identity, verified against the original generated asset kit and the identical user-approved archive on 2026-12-31. No third-party imagery, font binaries or source design kit are redistributed. The wordmark raster uses the existing approved typography; Barlow Condensed, Space Grotesk and DM Mono are available under OFL 1.1. See their official font licenses. Display only; formal name/mark clearance remains outstanding.
+
+SHA-256
+c12a8bb21a8cda41942ab885fc748c8ce3fb52220d1b97f82f7e6787b1e521e0  mark-mint.svg
+5ae795b282708db96916a75d0d3e82cb82bc86abe1e64cec74ed540d73d9f198  avatar-256.png
+58492d89d37720c98616720a15c129b72bc838138877fd0cd14e9ebfee1aefa0  github-social-preview.png
